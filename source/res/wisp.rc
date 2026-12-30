@@ -1,0 +1,16 @@
+#include <windows.h>
+1 ICON "wisp.ico"
+10 RCDATA "wisp.ttf"
+1 24 "wisp.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040904b0" BEGIN
+  VALUE "FileDescription", "Wisp"
+  VALUE "ProductName", "Wisp"
+  VALUE "FileVersion", "1.0"
+  VALUE "OriginalFilename", "wisp.exe"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x409, 1200 END
+END

@@ -1,0 +1,7 @@
+source/build/
+data/
+songs/
+*.exe
+*.zip
+*.mp3
+*.lrc
